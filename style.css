@@ -1,0 +1,87 @@
+body{
+    background-color: rgb(238, 230, 226);
+    border: 10px solid rgb(11, 2, 39);
+    padding: 40px;
+    margin: 20px;
+}
+
+div{
+    background-color: rgb(4, 1, 19);
+    padding: 20px;
+    color: white;
+}
+
+h1{
+    color: rgb(9, 3, 27);
+}
+
+.titulo{
+    text-align: center;
+}
+
+.boton {
+  display: inline-block;
+  padding: 10px 18px;
+  margin: 0 100px; /* espacio a la izquierda y derecha */
+  background-color: #070218;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+
+.boton:hover {
+      background-color: #020f1c; /* color al pasar el mouse */
+}
+
+.menu{
+    text-align: center;
+    margin-top: 20px;
+}    
+
+.texto{
+    text-align: center;
+    font-size: 18px;
+}
+
+img{
+    width: 300px;               /* tamaño de cada imagen */
+    border: 2px solid #070218;     /* borde opcional */
+    border-radius: 15px;
+    margin: 50px auto;
+}
+
+footer{
+    background-color: #070218;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.progra1{
+    text-align: center;
+    font-size: 18px;
+}
+
+.progra2{
+    text-align: center;
+    font-size: 18px;
+}
+
+.compu{
+    text-align: center;
+    font-size: 18px;
+}
+
+.mate{
+    text-align: center;
+    font-size: 18px;
+}
+
+.lit{
+    text-align: center;
+    font-size: 18px;
+}
